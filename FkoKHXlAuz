@@ -1,0 +1,26 @@
+import random
+
+def generate_random_string(length=10):
+    letters = 'abcdefghijklmnopqrstuvwxyz'
+    random_string = ''.join(random.choice(letters) for i in range(length))
+    return random_string
+
+random_string = generate_random_string(15)
+print(random_string)
+
+random_numbers = [random.randint(1, 100) for _ in range(10)]
+print(random_numbers)
+
+class Person:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+    def print_info(self):
+        print(f"Name: {self.name}, Age: {self.age}")
+
+person1 = Person("Alice", 25)
+person2 = Person("Bob", 30)
+
+person1.print_info()
+person2.print_info()
